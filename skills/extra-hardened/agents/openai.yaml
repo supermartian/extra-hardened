@@ -1,0 +1,3 @@
+interface:
+  display_name: "Extra Hardened"
+  short_description: "Coordinate C and C++ module design, docs, lint and ASan"

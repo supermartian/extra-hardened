@@ -1,0 +1,3 @@
+interface:
+  display_name: "Extra Hardened Lint"
+  short_description: "Run extra-harden-lint and triage C and C++ findings"

@@ -1,0 +1,7 @@
+/build/
+/extra-harden-lint
+/.extra-harden-cache/
+__pycache__/
+
+/extra-harden-lint-src.tar.gz
+/extra-hardened.tar.gz

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Extra Hardened Docs"
+  short_description: "Write Linux-style subsystem and API documentation"

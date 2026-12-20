@@ -1,0 +1,3 @@
+interface:
+  display_name: "Extra Hardened Modules"
+  short_description: "Define module contracts, dependencies and lifetimes"
